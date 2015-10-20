@@ -50,3 +50,30 @@
 
   * **Code:** 400 BAD REQUEST <br />
     **Content:** `{ error : Not valid paramaters }`
+
+* **URL**
+
+  api/group
+
+* **Method:**
+  
+  `POST`
+
+* **Data Params**
+
+  {'username':'test', 'password':'test', 'email' : 'test@test.com'}
+
+* **Success Response:**
+
+  * **Code:** 200 <br />
+    **Content:** `{ result : success }`
+ 
+* **Error Response:**
+
+  * **Code:** 409 CONFLICT <br />
+    **Content:** `{ error : User is already registered }`
+
+  OR
+
+  * **Code:** 400 BAD REQUEST <br />
+    **Content:** `{ error : Not valid paramaters }`
