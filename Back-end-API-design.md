@@ -1,3 +1,7 @@
+# Back end API documentation
+* API ENDPOINT
+http://refly-bd.heroku.com/
+
 | URL           | description   |      method   |  params  | Success response    | 
 | ------------- | ------------- | ------------- | -------  |    ---------------- |
 | api/register  | once facebook authentication success, client should send a request to update or create an entry in user database  | POST |  {'user_fb_id':'test', 'user_fb_name' : 'test'} | code: 200, {'result' : 'success'}|
