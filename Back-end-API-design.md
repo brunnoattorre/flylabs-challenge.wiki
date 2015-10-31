@@ -3,7 +3,7 @@
 http://refly-bd.heroku.com/
 
 | URL           | description   |      method   |  params  | Success response    | 
-| ------------- | ------------- | ------------- | -------  |    ---------------- |
+| ---- | ------ | ------ | ---  |    ------- |
 | api/register  | once facebook authentication success, client should send a request to update or create an entry in user database  | POST |  {'user_fb_id':'test', 'user_fb_name' : 'test'} | code: 200, {'result' : 'success'}|
 | api/groups  | create a group | POST |  {'user_fb_id':'test', 'group_name':'test'} | code: 200, {'result' : 'success'}|
 | api/groups  | get group lists | GET |  optional : {'user_fb_id':'test'} | code: 200, {'group_ids' : ['123','456', '789']}|
